@@ -1,4 +1,4 @@
-You may order the capes `pcb/octoscroller.*` from iTeadMall or Seeedstudio. You'll get a batch of 10. As the cape is _large_ you have to order 10x10cm (about 19$ + shipping). Buy some 2x8 IDC-Headers, pin headers and a 74LVC165/HC165. That will reduce the pain of wiring.
+You may order the capes `pcb/octoscroller.*` from iTeadMall or Seeedstudio. You'll get a batch of 10. As the cape is _large_ you have to order 10x10cm (about 19$ + shipping). Buy some 2x8 IDC-Headers, pin headers and a 74LVC/HC245. That will reduce the pain of wiring.
 
 ## Some Parts of the display flicker or have a constant color/colors missing
 You may experience something like this (JPx):
